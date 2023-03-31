@@ -31,6 +31,26 @@
 - あえて目的・コンセプトは設けない
   - 各Dojoができることをやる
 
+# 成果物
+
+- チラシ (T.B.D)
+- ポスター (T.B.D)
+- WEBサイト (T.B.D)
+  - [福島でかドージョー2023](https://decadojo.fukushima-coderdojo.com/)
+  - [福島CoderDojo紹介ページ](https://fukushima-coderdojo.com/)
+- スタッフTシャツ (T.B.D)
+- [参加申込フォーム](https://docs.google.com/forms/d/e/1FAIpQLSf5x3ylVlNxIcj7LT6mBPY81FtcJ4-sc7L_WLT3tzkue4X8Pw/viewform)
+- [お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSdblQsxbMjLRjA0Srl7DA8oG0bf6mqAjZbIdecalmlfJZS7VQ/viewform)
+- [スポンサー向け企画書](https://docs.google.com/document/d/1DNSS_DbWT91GzK62SIHmJkrDoWMrZy3HXpAE-Y2cnVM/edit?usp=sharing)
+- 開催の模様を収めた動画 (T.B.D)
+
+# 開催実績
+
+|参加者数| ? |
+| -- | -- |
+|協賛社数| ? |
+|協賛金| ? |
+
 # 議事録
 
 - [[#0 @Slack 20230227]]
