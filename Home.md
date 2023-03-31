@@ -16,6 +16,21 @@
 #CoderDojo
 ```
 
+# タイムテーブル
+
+[タイムテーブル](https://docs.google.com/spreadsheets/d/1M-enMsHlPRtdtbhVulvxlIAUhihktnjrblr5lcryo4E/edit#gid=1019823927)
+
+# 検討資料
+
+- [福島 でかドージョー 検討事項](https://docs.google.com/spreadsheets/d/1M-enMsHlPRtdtbhVulvxlIAUhihktnjrblr5lcryo4E/edit?usp=sharing)
+- あれこれ作らず、この資料一つに統一
+
+# 活動ポリシー
+
+- 無理しない
+- あえて目的・コンセプトは設けない
+  - 各Dojoができることをやる
+
 # 議事録
 
 - [[#0 @Slack 20230227]]
