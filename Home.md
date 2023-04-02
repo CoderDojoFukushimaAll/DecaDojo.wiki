@@ -35,7 +35,7 @@
 
 - チラシ (T.B.D)
 - ポスター (T.B.D)
-- WEBサイト (T.B.D)
+- WEBサイト
   - [福島でかドージョー2023](https://decadojo.fukushima-coderdojo.com/)
   - [福島CoderDojo紹介ページ](https://fukushima-coderdojo.com/)
 - スタッフTシャツ (T.B.D)
