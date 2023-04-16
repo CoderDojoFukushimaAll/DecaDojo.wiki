@@ -30,6 +30,7 @@
 - 無理しない
 - あえて目的・コンセプトは設けない
   - 各Dojoができることをやる
+- [CoderDojo憲章](https://coderdojo.jp/docs/charter)
 
 # 成果物
 
